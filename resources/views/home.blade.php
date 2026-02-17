@@ -1,12 +1,15 @@
-<h1>
-    Welcome, {{ $name }}!
-</h1>
-<ul>
-    @foreach($habits as $habit)
-        <li>{{ $habit }}</li>
-    @endforeach
-</ul>
-
-@auth
-    <p>You are logged in as {{ auth()->user()->name }}.</p>
-@endauth
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>{{ config('app.name') }}</title>
+    @vite('resources/css/app.css')
+</head>
+<body>
+    <h1 class="text-3xl font-bold text-center mt-10">
+        Bem-vindo ao {{ config('app.name') }}
+    </h1>
+</body>
+</html>
